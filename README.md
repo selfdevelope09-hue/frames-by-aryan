@@ -24,7 +24,7 @@ Then open `http://localhost:8000`.
 4. Copy the Firebase Web app configuration fields (`apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, `appId`) into `firebase-config.js`. Firebase web configuration is public; do not put private service-account credentials in this file.
 5. Publish the included Firestore rules with `firebase deploy --only firestore:rules` (or paste `firestore.rules` into the Firebase Console).
 6. In Firestore Console, create a document in the `admins` collection whose document ID is the admin user's Firebase Authentication UID. The document may be empty. Only that user can read their own admin record; clients cannot add or change admin records.
-7. Select the Firebase project with `firebase use --add`, then deploy the site with Firebase Hosting (`firebase deploy --only hosting`).
+7. The default Firebase project is set in `.firebaserc`. Deploy the rules and site with `firebase deploy`.
 
 Public visitors can submit validated enquiries but cannot read or modify submissions. Admins can sign in at `/admin.html`, view enquiries and mark them as contacted. Firestore rules enforce those permissions; hiding the admin page is not used as access control.
 

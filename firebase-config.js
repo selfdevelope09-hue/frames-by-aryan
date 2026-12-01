@@ -1,9 +1,9 @@
-// Replace these values with the Firebase web app configuration for your project.
 export const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_FIREBASE_APP_ID",
+  apiKey: "AIzaSyCX8suHSGtX18RsesvtpZTzRqNOlxwEBn0",
+  authDomain: "frame-by-aryan.firebaseapp.com",
+  projectId: "frame-by-aryan",
+  storageBucket: "frame-by-aryan.firebasestorage.app",
+  messagingSenderId: "1086307839204",
+  appId: "1:1086307839204:web:ec8a8718ba119edd2ad0f1",
+  measurementId: "G-R3SB6X9VNE",
 };
