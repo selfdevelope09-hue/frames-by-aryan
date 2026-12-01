@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151612">
+    <title>Admin — Frames by Aryan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./admin.js"></script>
+  </head>
+  <body class="admin-body">
+    <header class="site-header admin-header">
+      <a class="wordmark" href="./index.html"><span class="wordmark-mark" aria-hidden="true">F<span>.</span></span><span>FRAMES <span class="wordmark-light">BY ARYAN</span></span></a>
+      <a class="nav-cta" href="./index.html">View website <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="admin-main">
+      <p class="eyebrow eyebrow-dark">PRIVATE WORKSPACE</p>
+      <h1>Enquiries, <em>in focus.</em></h1>
+      <p class="admin-intro">Sign in with the Firebase admin account to view and manage new project enquiries.</p>
+      <section class="admin-card" id="login-panel">
+        <h2>Admin sign in</h2>
+        <p class="admin-hint" id="setup-hint">Use the email and password configured in Firebase Authentication.</p>
+        <form class="admin-login-form" id="login-form">
+          <label for="admin-email">Email</label>
+          <input id="admin-email" name="email" type="email" autocomplete="username" required>
+          <label for="admin-password">Password</label>
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+          <button class="button button-dark" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+          <p class="admin-message" id="login-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section id="dashboard-panel" hidden>
+        <div class="admin-toolbar">
+          <div><h2>Project enquiries</h2><p id="inquiry-count">Loading…</p></div>
+          <div class="admin-actions"><button type="button" id="refresh-inquiries">Refresh</button><button type="button" id="sign-out">Sign out</button></div>
+        </div>
+        <div class="inquiry-list" id="inquiry-list" aria-live="polite"></div>
+      </section>
+      <a class="admin-back" href="./index.html">← Back to the website</a>
+    </main>
+  </body>
+</html>
