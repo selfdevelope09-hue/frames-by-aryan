@@ -29,6 +29,10 @@ Public visitors can submit validated enquiries but cannot read or modify submiss
 
 The Web app config is connected, but the enquiry form and admin portal will not work until Email/Password Authentication is enabled, the Firestore rules are published, and the admin UID document is created. Use the WhatsApp and email links as contact options until those steps are complete.
 
+## Use `aryan.stadiumconnect.in`
+
+In the Firebase Console for `frame-by-aryan`, open **Hosting → Add custom domain** and enter `aryan.stadiumconnect.in`. Firebase will provide a verification TXT record and the DNS records to route that hostname. Add only the records Firebase specifies for `aryan`; leave the existing root (`@`) and `www` records for `stadiumconnect.in` unchanged. After Firebase verifies the domain and provisions SSL, deploy this site with `firebase deploy`.
+
 ## Before launch
 
 - Replace the moodboard photography in `index.html` with Aryan's own approved work. Current images are illustrative stock photos and do not claim to be client projects.
